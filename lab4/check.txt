@@ -1,0 +1,20 @@
+1. заказы (seed=404, map=4, partitions=4)
+  отчёт (коп.): beauty=43245410, books=41662987, clothing=42029128, electronics=43276837, groceries=41605563, home=41419371, sports=42760706, toys=41805343
+  PAID=33422  shuffle=33422  по партициям=[8520, 4151, 8383, 12368]  DLQ=0 (уникальных 0)  повторных выдач=0
+PASS — 40 баллов
+2. локальные суммы (seed=404, map=4, partitions=4)
+  отчёт (коп.): beauty=43245410, books=41662987, clothing=42029128, electronics=43276837, groceries=41605563, home=41419371, sports=42760706, toys=41805343
+  PAID=33422  shuffle=1200  по партициям=[300, 150, 300, 450]  DLQ=0 (уникальных 0)  повторных выдач=0
+PASS — 20 баллов
+3. битые строки (seed=404, map=4, partitions=4)
+  отчёт (коп.): beauty=43245410, books=41662987, clothing=42029128, electronics=43276837, groceries=41605563, home=41419371, sports=42760706, toys=41805343
+  PAID=33422  shuffle=1200  по партициям=[300, 150, 300, 450]  DLQ=15 (уникальных 15)  повторных выдач=0
+PASS — 20 баллов
+4. повторная доставка (seed=404, map=4, partitions=4)
+  отчёт (коп.): beauty=43245410, books=41662987, clothing=42029128, electronics=43276837, groceries=41605563, home=41419371, sports=42760706, toys=41805343
+  PAID=33422  shuffle=1233  по партициям=[306, 153, 309, 465]  DLQ=17 (уникальных 15)  повторных выдач=6
+  обрывы: chunk_0010 на APPEND, chunk_0042 на ACK, chunk_0055 на APPEND, chunk_0084 на ACK, chunk_0105 на APPEND, chunk_0126 на ACK
+  chunk_0042/books: попытка=1 tag=43 → shuffle[3][125] key=chunk_0042:books value=433137
+  chunk_0042/books: попытка=2 tag=46 → shuffle[3][135] key=chunk_0042:books value=433137
+PASS — 20 баллов
+Итого: 100/100

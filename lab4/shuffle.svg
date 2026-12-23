@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="430" viewBox="0 0 800 430"><rect width="800" height="430" fill="white"/><g font-family="Arial, sans-serif">
+<text x="26" y="35" font-size="21" fill="#24334b" text-anchor="start">Число записей в журнале shuffle</text>
+<text x="70" y="370" font-size="14" fill="#24334b" text-anchor="end">0</text>
+<path d="M80 365 H765" stroke="#d6dfe9"/>
+<text x="70" y="315" font-size="14" fill="#24334b" text-anchor="end">8 000</text>
+<path d="M80 310 H765" stroke="#d6dfe9"/>
+<text x="70" y="260" font-size="14" fill="#24334b" text-anchor="end">16 000</text>
+<path d="M80 255 H765" stroke="#d6dfe9"/>
+<text x="70" y="205" font-size="14" fill="#24334b" text-anchor="end">24 000</text>
+<path d="M80 200 H765" stroke="#d6dfe9"/>
+<text x="70" y="150" font-size="14" fill="#24334b" text-anchor="end">32 000</text>
+<path d="M80 145 H765" stroke="#d6dfe9"/>
+<text x="70" y="95" font-size="14" fill="#24334b" text-anchor="end">40 000</text>
+<path d="M80 90 H765" stroke="#d6dfe9"/>
+<rect x="138" y="135.22375" width="124" height="229.77625" fill="#2155af"/>
+<text x="200" y="124.22375" font-size="18" fill="#2155af" text-anchor="middle">33 422</text>
+<text x="200" y="395" font-size="16" fill="#24334b" text-anchor="middle">Уровень 1</text>
+<rect x="363" y="356.75" width="124" height="8.25" fill="#00796a"/>
+<text x="425" y="345.75" font-size="18" fill="#00796a" text-anchor="middle">1 200</text>
+<text x="425" y="395" font-size="16" fill="#24334b" text-anchor="middle">Уровень 2</text>
+<rect x="588" y="356.523125" width="124" height="8.476875" fill="#b55215"/>
+<text x="650" y="345.523125" font-size="18" fill="#b55215" text-anchor="middle">1 233</text>
+<text x="650" y="395" font-size="16" fill="#24334b" text-anchor="middle">Уровень 4</text>
+</g></svg>
